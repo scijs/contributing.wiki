@@ -2,10 +2,28 @@ This is a rough sketch of the scijs style guide. Once complete, this will become
 
 TO DO: integrate polishing guidelines at: https://github.com/scijs/contributing/issues/26
 
+## Semver
+
+- Follow [semver](http://semver.org/)
+- Dependencies should have version `>= 1`
+- All dependencies should use caret `^`
+- When published, your package should have version `>= 1.0.0`
+
+## package.json
+- Include issue URL
+- Include repo URL
+- Include keywords
+ - Guidelines (`"scijs"`, `"linearalgebra"` vs. `"linear-algebra"` vs. `"linear algebra"`?)
+- License (= MIT, see below)
+- cwise dependency as browserify transform:
+ - `"browserify": {"transform": ["cwise"]}
 
 ## Design
 
 - How much to include in a single repo. Are we happy with lots of functions in the root directory so that they can be included in a `ndarray-blas-level1/axpy`-style format? My feeling is that separate repos are more intellectually satisfying but cause big maintenance headaches.
+
+## Badges
+
 
 ## README sections
 
