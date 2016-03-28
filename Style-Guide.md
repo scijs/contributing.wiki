@@ -17,6 +17,7 @@ This is a rough sketch of the scijs style guide. Once complete, this will become
 ## Licensing/Attribution
 
 - Unless otherwise specified: &copy; 201X. Scijs Authors. MIT License.
+- Under what circumstances is it reasonable (or even preferable) to harvest code from netlib or other sources? Can GPL-like or patented code be used as long as large caveats are noted?
 
 ## Package naming
 
@@ -27,7 +28,7 @@ This is a rough sketch of the scijs style guide. Once complete, this will become
 - Bad input: `throw new Error('message with meaningful details about the bad input, i.e. "Expected a String for xxx but got an Array.")
 - Failed execution (e.g. divide by zero): Where applicable, return early with falsey output but do not throw an exception.
 
-## Dealing with ndarrays
+## ndarray-specific concerns
 
 - How and when should functions accept ndarrays vs. plain arrays. This is one of the biggest sticking points. Let's develop guidelines that steer these decisions.
 - Priorities:
