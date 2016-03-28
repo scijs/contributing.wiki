@@ -1,5 +1,9 @@
 This is a rough sketch of the scijs style guide. Once complete, this will become the README for scijs/contributing.
 
+## Design
+
+- How much to include in a single repo. Are we happy with lots of functions in the root directory so that they can be included in a `ndarray-blas-level1/axpy`-style format? My feeling is that separate repos are more intellectually satisfying but cause big maintenance headaches.
+
 ## README sections
 
 - Introduction
