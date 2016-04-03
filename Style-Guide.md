@@ -60,6 +60,22 @@ TO DO: integrate polishing guidelines at: https://github.com/scijs/contributing/
 
 - [`mocha`](https://mochajs.org/) or [`tape`](https://github.com/substack/tape)
  - pros? cons? comparison? `tape` is great but the resulting tests always strike me as kinda dense, but maybe that's an unrelated style issue.
+- `.travis.yml`: Should contain the following node versions, at least. Some dev dependencies may fail for very old version of node (< 0.8). Should this be dealt with somehow?
+
+```yaml
+language: node_js
+node_js:
+  - "5"
+  - "5.1"
+  - "4"
+  - "4.2"
+  - "4.1"
+  - "4.0"
+  - "0.12"
+  - "0.11"
+  - "0.10"
+  - "iojs"
+```
 
 ## Benchmarks
 
